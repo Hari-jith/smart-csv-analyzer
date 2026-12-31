@@ -1,0 +1,21 @@
+CustomerID,Gender,SeniorCitizen,TenureMonths,InternetService,ContractType,MonthlyCharges,TotalCharges,Churn
+CUST-001,Female,0,12,DSL,Month-to-month,45.85,550.20,No
+CUST-002,Male,0,34,Fiber,One year,89.50,3043.00,No
+CUST-003,Male,0,2,DSL,Month-to-month,53.85,108.15,Yes
+CUST-004,Female,1,45,Fiber,One year,98.20,4419.00,No
+CUST-005,Female,0,8,Fiber,Month-to-month,76.35,610.80,Yes
+CUST-006,Male,0,22,DSL,Month-to-month,60.15,1323.30,Yes
+CUST-007,Female,0,10,DSL,Month-to-month,29.75,301.90,No
+CUST-008,Female,0,28,Fiber,Month-to-month,104.80,3046.05,Yes
+CUST-009,Male,1,62,DSL,Two year,56.15,3487.80,No
+CUST-010,Male,0,13,Fiber,Month-to-month,94.40,1274.00,Yes
+CUST-011,Male,0,16,DSL,Month-to-month,18.95,326.80,No
+CUST-012,Female,0,58,Fiber,Two year,100.35,5681.10,No
+CUST-013,Male,0,49,Fiber,One year,95.10,4659.90,No
+CUST-014,Female,0,25,DSL,Month-to-month,64.30,1607.50,Yes
+CUST-015,Male,0,69,Fiber,Two year,113.25,7895.80,No
+CUST-016,Female,1,52,Fiber,One year,80.85,4204.20,No
+CUST-017,Female,0,3,DSL,Month-to-month,35.20,105.60,Yes
+CUST-018,Male,0,71,Fiber,Two year,116.05,8239.55,No
+CUST-019,Female,0,38,DSL,One year,48.50,1843.00,No
+CUST-020,Male,0,7,Fiber,Month-to-month,84.15,589.05,Yes
