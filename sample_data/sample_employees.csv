@@ -1,0 +1,21 @@
+EmployeeID,FullName,Department,Role,Salary,YearsExperience,PerformanceScore,RemoteWork,Attrition
+101,Alice Johnson,Engineering,Software Engineer,85000,4,88,Yes,No
+102,Bob Smith,Marketing,Marketing Lead,72000,6,74,No,No
+103,Charlie Davis,Engineering,Senior Architect,125000,11,95,Yes,No
+104,Diana Prince,Sales,Account Executive,68000,3,81,No,Yes
+105,Evan Wright,HR,Talent Acquisition,55000,2,69,Yes,No
+106,Fiona Gallagher,Engineering,QA Specialist,64000,4,77,No,No
+107,George Clark,Finance,Financial Analyst,78000,5,84,No,No
+108,Hannah Abbott,Marketing,Content Strategist,59000,3,79,Yes,No
+109,Ian Malcolm,Engineering,Data Engineer,94000,7,90,Yes,No
+110,Julia Roberts,Sales,Sales Director,118000,10,92,No,No
+111,Kevin Bacon,Finance,Senior Accountant,82000,6,83,No,No
+112,Laura Croft,HR,HR Manager,76000,5,85,Yes,No
+113,Michael Scott,Sales,Regional Manager,75000,8,65,No,Yes
+114,Nina Patel,Engineering,Backend Developer,89000,5,89,Yes,No
+115,Oscar Martinez,Finance,Accountant,71000,4,86,No,No
+116,Pam Beesly,HR,Coordinator,48000,3,72,No,No
+117,Quentin Tarantino,Marketing,Creative Lead,91000,8,91,Yes,No
+118,Rachel Green,Sales,Sales Associate,52000,2,70,No,Yes
+119,Steve Rogers,Engineering,Tech Lead,110000,9,94,Yes,No
+120,Tony Stark,Engineering,VP of R&D,160000,15,99,Yes,No
